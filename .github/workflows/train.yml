@@ -20,7 +20,7 @@ jobs:
         run: |
           pip install mlflow pandas numpy scikit-learn
 
-      - name: Run MLProject
-        run: |
-          cd MLProject
-          mlflow run .
+      - name: Run Training Script
+      run: |
+      cd MLProject
+      python modelling.py
