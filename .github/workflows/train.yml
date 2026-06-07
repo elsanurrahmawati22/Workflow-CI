@@ -24,3 +24,9 @@ jobs:
         run: |
           cd MLProject
           python modelling.py
+
+      - name: Upload Dataset Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: telco-dataset
+          path: MLProject/telco_churn_preprocessed.csv
